@@ -1,0 +1,9 @@
+python.dotenv
+langchain
+langgraph
+langchain-mcp-adapters
+langchain-openai
+langgraph_supervisor
+beautifulsoup4
+requests
+yfinance
